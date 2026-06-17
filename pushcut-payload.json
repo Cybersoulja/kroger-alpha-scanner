@@ -1,0 +1,8 @@
+{
+  "text": "Kroger Alpha Detected: FREE Crest Pro-Health",
+  "title": "🚨 Deal Scanner",
+  "input": "https://www.kroger.com/cl/coupons/",
+  "sound": "vibrate",
+  "devices": ["Cybersoulja_iPhone14"],
+  "image": "https://example.com/crest-image.jpg"
+}
